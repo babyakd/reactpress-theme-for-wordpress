@@ -57,6 +57,10 @@ Yes. Use Appearance → Customize → ReactPress Blog → Colors, or Appearance 
 
 The home and archive feeds load the next page of posts automatically as you scroll. Turn it off under Appearance → Customize → ReactPress Blog → Layout & Feed to restore classic pagination.
 
+= Which translations come with the theme? =
+
+The theme includes Simplified Chinese (zh_CN) and Vietnamese (vi). In the WordPress dashboard, go to Settings → General, choose a Site Language, and click Save Changes. This changes the language of the theme labels. Your posts and pages keep their original text.
+
 == Changelog ==
 
 = 1.3.14 =
